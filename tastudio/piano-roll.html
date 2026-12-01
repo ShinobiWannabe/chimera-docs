@@ -53,7 +53,7 @@
   <main id="main" class="content">
     <div class="eyebrow">TAStudio</div><h1>Piano Roll</h1>
 <h2 id="what">What It Is</h2>
-<p>The piano roll is the main table in TAStudio. Each row is one frame, and each column is one control, such as a button of a controller. A mark in a cell means the button is pressed on that frame. The name comes from piano roll music, where each note is a mark on a grid. The pictures on these pages come from a project of The Legend of Zelda (NES) on the Mesen core. The Zelda project shows four controllers, two Zapper columns (T and F) and mat columns, among others.</p>
+<p>The piano roll is the main table in TAStudio. Each row is one frame, and each column is one control, such as a button of a controller. A mark in a cell means the button is pressed on that frame. The name comes from piano roll music, where each note is a mark on a grid. The pictures on these pages come from a project of The Legend of Zelda (NES) on the Mesen core. The Zelda project shows one controller, with the columns A, B, s (Select), S (Start), U, D, L and R (the four directions). The examples start with the roll scrolled to frame 72011 and the game on frame 72016.</p>
 <h2 id="used-for">What It Is Used For</h2>
 <ul>
 <li>Pressing and releasing buttons frame by frame.</li>
@@ -72,12 +72,17 @@
 <h3 id="buttons">Press and Release Buttons</h3>
 <ul>
 <li>Click a button cell to press the button on that frame. Click again to release it.</li>
-<li>Drag up or down from a cell. Every cell you pass gets the state of the cell you started on. The drag stays in its column.</li>
+<li>Press the mouse button on a cell and drag up or down. The cell you start on changes first, and every cell you pass gets its new state. The drag stays in its column.</li>
 <li>Hold Alt while you click and drag to paint with the column's pattern from the Paint Patterns settings.</li>
 <li>Hold the pointer over a column heading to see the control's full name and, when the core knows it, what the game calls it.</li>
 <li>Right-click a column heading for Auto-hold and the column choices. See <a href="split-input-rolls.html">Split Input Rolls</a>.</li>
 </ul>
-<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-column-tooltip.png" alt="The piano roll headings with the pointer over a B column and a tooltip reading P3 B" width="450" height="145"><noscript><img src="../assets/chimera-screenshots/tastudio-column-tooltip.png" alt="The piano roll headings with the pointer over a B column and a tooltip reading P3 B" width="450" height="145"></noscript><figcaption>Holding the pointer over a heading shows the control's full name, here the B button of controller 3.</figcaption></figure>
+<p>The pictures below show each way in turn. The red marks show where the mouse was pressed and where it moved. They are not part of TAStudio.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-pr-start.png" alt="The piano roll scrolled to frame 72011, with the game on frame 72016, R held on most frames, A on 72029 to 72035 and L from 72041" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-pr-start.png" alt="The piano roll scrolled to frame 72011, with the game on frame 72016, R held on most frames, A on 72029 to 72035 and L from 72041" width="626" height="620"></noscript><figcaption>The starting point. R is held, then A is pressed on 72029 to 72035, and L from 72041.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-pr-click.png" alt="A red ring on the B cell of frame 72018, which now shows B" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-pr-click.png" alt="A red ring on the B cell of frame 72018, which now shows B" width="626" height="620"></noscript><figcaption>One click on the B cell of frame 72018 presses B on that frame. A second click there releases it.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-pr-drag.png" alt="A red arrow from the A cell of 72036 down to 72040, and A is now pressed on 72036 to 72040" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-pr-drag.png" alt="A red arrow from the A cell of 72036 down to 72040, and A is now pressed on 72036 to 72040" width="626" height="620"></noscript><figcaption>Press on the empty A cell of 72036 and drag down to 72040. The first cell becomes pressed, so every cell passed is pressed too.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-pr-release.png" alt="A red arrow from the R cell of 72030 up to 72024, and R is now released on 72024 to 72030" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-pr-release.png" alt="A red arrow from the R cell of 72030 up to 72024, and R is now released on 72024 to 72030" width="626" height="620"></noscript><figcaption>Press on the pressed R cell of 72030 and drag up to 72024. The first cell becomes released, so R is released on every cell passed.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-column-tooltip.png" alt="The piano roll headings with the pointer over the B column and a tooltip reading P1 B" width="420" height="270"><noscript><img src="../assets/chimera-screenshots/tastudio-column-tooltip.png" alt="The piano roll headings with the pointer over the B column and a tooltip reading P1 B" width="420" height="270"></noscript><figcaption>Holding the pointer over a heading shows the control's full name, here the B button of controller 1.</figcaption></figure>
 <h3 id="analog">Enter Analog Values</h3>
 <ul>
 <li>Click an analog cell to pick it. A bar opens under the roll with the control's name, the frame, a value box, Set and Done. Type a value and press Set or Enter. Done closes the bar.</li>
@@ -88,11 +93,12 @@
 <ul>
 <li>Click a frame number to select that frame. Drag down the frame numbers, or Shift+click another one, to select a run of frames. A selection is always one run of frames in a row.</li>
 <li>Use the Edit menu or its hotkeys to copy, paste, clear, delete, insert and clone the selected frames. See <a href="menu-options.html">Menu Options</a>.</li>
-<li>Right-click the selection for markers, the greenzone and the same edit items.</li>
+<li>Right-click the selection for markers, the greenzone and the same edit items. See <a href="#menu">The Right-Click Menu</a> below.</li>
 <li>Double-click a frame number to put a marker there. On a frame that already has your marker, it asks for the marker's text.</li>
 <li>Hold Alt and drag a marker's frame number to move the marker to another frame.</li>
 </ul>
-<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-selected-rows.png" alt="Seven selected frames, 21867 to 21873, highlighted across every column of the piano roll" width="718" height="220"><noscript><img src="../assets/chimera-screenshots/tastudio-selected-rows.png" alt="Seven selected frames, 21867 to 21873, highlighted across every column of the piano roll" width="718" height="220"></noscript><figcaption>Frames 21867 to 21873 selected by clicking 21867 and Shift+clicking 21873.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-selected-rows.png" alt="Frames 72020 to 72027 highlighted, with red rings on 72020 and 72027" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-selected-rows.png" alt="Frames 72020 to 72027 highlighted, with red rings on 72020 and 72027" width="626" height="620"></noscript><figcaption>Click 72020, then Shift+click 72027, to select the eight frames between them. The status bar says Selected 8 frames.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-pr-marker-dblclick.png" alt="Frame 72020 marked in yellow after a double-click, and 72020 added to the Markers list" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-pr-marker-dblclick.png" alt="Frame 72020 marked in yellow after a double-click, and 72020 added to the Markers list" width="626" height="973"></noscript><figcaption>A double-click on the frame number 72020 puts a marker there. The frame number turns yellow and the marker is added to the Markers list.</figcaption></figure>
 <h3 id="right-drag">Right-Button Drags on the Frame Numbers</h3>
 <p>Press the right mouse button on a frame number with a key held, then drag. One drag is one step of undo.</p>
 <div class="tablewrap"><table><thead><tr><th>Key held</th><th>What the drag does</th></tr></thead><tbody>
@@ -102,6 +108,87 @@
 <tr><td class="nm"><strong>Alt</strong></td><td class="desc">Moves the selected frames to where you let go.</td></tr>
 </tbody></table></div>
 <p>When you edit a frame before the frame the game is on, the saved states after it no longer match and TAStudio drops them. If Auto-restore last position is on in the Playback box, TAStudio then seeks back to the frame you were on.</p>
+<h2 id="menu">The Right-Click Menu</h2>
+<p>Select one or more frames, then right-click a frame number. The menu acts on the selected frames. Every edit in it is one step of undo, so Ctrl+Z puts the movie back. Each picture below shows the movie right after the item was used, and each edit was undone before the next.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-row-menu.png" alt="The right-click menu open on frames 72020 to 72027, from Set Markers to Truncate Movie" width="626" height="800"><noscript><img src="../assets/chimera-screenshots/tastudio-row-menu.png" alt="The right-click menu open on frames 72020 to 72027, from Set Markers to Truncate Movie" width="626" height="800"></noscript><figcaption>The right-click menu. Remove Markers is grey because none of the selected frames has a marker. Paste and Paste Insert are grey because nothing was copied yet.</figcaption></figure>
+<div class="tablewrap"><table><thead><tr><th>Item</th><th>What it does</th></tr></thead><tbody>
+<tr><td class="nm"><strong>Set Markers</strong></td><td class="desc">Puts a marker on every selected frame. With more than 50 frames selected it asks first.</td></tr>
+<tr><td class="nm"><strong>Set Marker with Text</strong></td><td class="desc">Asks for a name, then puts one marker with that name on the first selected frame.</td></tr>
+<tr><td class="nm"><strong>Remove Markers</strong></td><td class="desc">Takes away every marker on the selected frames. It is grey when none of them has a marker. The run's own markers, such as Run start, stay.</td></tr>
+<tr><td class="nm"><strong>Deselect</strong></td><td class="desc">Clears the selection. The status bar then says Selected 0 frames.</td></tr>
+<tr><td class="nm"><strong>Select between Markers</strong></td><td class="desc">Selects the frames from the marker before the frame the game is on up to the frame before the next marker. It goes by the frame the game is on, not the frame you right-clicked.</td></tr>
+<tr><td class="nm"><strong>Clear Greenzone</strong></td><td class="desc">Drops every saved state except the one for the frame the game is on. Moving back then has to replay the movie from an earlier state, which takes longer.</td></tr>
+<tr><td class="nm"><strong>Cancel Seek</strong></td><td class="desc">Stops a seek that plays to a frame, which happens when Turbo seek is off. It is grey when no seek is running.</td></tr>
+<tr><td class="nm"><strong>Copy</strong></td><td class="desc">Copies the input of the selected frames.</td></tr>
+<tr><td class="nm"><strong>Paste</strong></td><td class="desc">Writes the copied frames over the frames from the first selected one.</td></tr>
+<tr><td class="nm"><strong>Paste Insert</strong></td><td class="desc">Puts the copied frames in before the first selected frame and moves the frames there later.</td></tr>
+<tr><td class="nm"><strong>Cut</strong></td><td class="desc">Copies the selected frames, then takes them out of the movie.</td></tr>
+<tr><td class="nm"><strong>Clear</strong></td><td class="desc">Releases every button on the selected frames. The frames stay where they are.</td></tr>
+<tr><td class="nm"><strong>Delete</strong></td><td class="desc">Takes the selected frames out of the movie without copying them.</td></tr>
+<tr><td class="nm"><strong>Insert</strong></td><td class="desc">Puts one empty frame in before the first selected frame.</td></tr>
+<tr><td class="nm"><strong>Insert # of Frames</strong></td><td class="desc">Asks how many empty frames to put in before the first selected frame.</td></tr>
+<tr><td class="nm"><strong>Clone</strong></td><td class="desc">Puts a copy of the selected frames right after them.</td></tr>
+<tr><td class="nm"><strong>Clone # Times</strong></td><td class="desc">Asks how many copies of the selected frames to put after them.</td></tr>
+<tr><td class="nm"><strong>Truncate Movie</strong></td><td class="desc">Takes away every frame from the first selected frame to the end of the movie.</td></tr>
+<tr><td class="nm"><strong>Branch</strong></td><td class="desc">Makes a branch at the frame the game is on. It is in the menu only when you right-click that frame. See <a href="branches.html">Branches</a>.</td></tr>
+</tbody></table></div>
+<h3 id="menu-set-markers">Set Markers</h3>
+<p>Puts a marker on every selected frame. With more than 50 frames selected it asks first.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-set-markers.png" alt="Frames 72020 to 72027 selected and eight new markers in the Markers list" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-set-markers.png" alt="Frames 72020 to 72027 selected and eight new markers in the Markers list" width="626" height="973"></noscript><figcaption>Set Markers on 72020 to 72027. The Markers list now has a marker for each of the eight frames.</figcaption></figure>
+<h3 id="menu-set-marker-with-text">Set Marker with Text</h3>
+<p>Asks for a name, then puts one marker with that name on the first selected frame.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-marker-text.png" alt="A dialog titled Marker on frame 72020 with Dragon room typed in" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-marker-text.png" alt="A dialog titled Marker on frame 72020 with Dragon room typed in" width="626" height="620"></noscript><figcaption>Set Marker with Text asks for the marker's name.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-marker-text-done.png" alt="The Markers list with a marker on 72020 named Dragon room" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-marker-text-done.png" alt="The Markers list with a marker on 72020 named Dragon room" width="626" height="973"></noscript><figcaption>After OK, the marker is in the Markers list with its name.</figcaption></figure>
+<h3 id="menu-remove-markers">Remove Markers</h3>
+<p>Takes away every marker on the selected frames. It is grey when none of them has a marker. The run's own markers, such as Run start, stay.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-remove-markers.png" alt="Frame 72020 selected and its marker gone from the Markers list" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-remove-markers.png" alt="Frame 72020 selected and its marker gone from the Markers list" width="626" height="973"></noscript><figcaption>Remove Markers on 72020. Its marker is gone from the list, and the run's own markers stay.</figcaption></figure>
+<h3 id="menu-deselect">Deselect</h3>
+<p>Clears the selection. The status bar then says Selected 0 frames.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-deselect.png" alt="The piano roll with no frame selected" width="626" height="560"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-deselect.png" alt="The piano roll with no frame selected" width="626" height="560"></noscript><figcaption>After Deselect no frame is selected.</figcaption></figure>
+<h3 id="menu-select-between-markers">Select Between Markers</h3>
+<p>Selects the frames from the marker before the frame the game is on up to the frame before the next marker. It goes by the frame the game is on, not the frame you right-clicked.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-select-between.png" alt="Frames 72020 to 72029 selected, between the markers on 72020 and 72030, with the game on 72025" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-select-between.png" alt="Frames 72020 to 72029 selected, between the markers on 72020 and 72030, with the game on 72025" width="626" height="973"></noscript><figcaption>The game is on 72025 and there are markers on 72020 and 72030, so Select between Markers selects 72020 to 72029.</figcaption></figure>
+<h3 id="menu-clear-greenzone">Clear Greenzone</h3>
+<p>Drops every saved state except the one for the frame the game is on. Moving back then has to replay the movie from an earlier state, which takes longer.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-clear-greenzone.png" alt="The status bar reading States 1 after Clear Greenzone" width="626" height="973"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-clear-greenzone.png" alt="The status bar reading States 1 after Clear Greenzone" width="626" height="973"></noscript><figcaption>After Clear Greenzone the status bar says States 1.</figcaption></figure>
+<h3 id="menu-cancel-seek">Cancel Seek</h3>
+<p>Stops a seek that plays to a frame, which happens when Turbo seek is off. It is grey when no seek is running.</p>
+<h3 id="menu-copy">Copy</h3>
+<p>Copies the input of the selected frames.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-copy.png" alt="Frames 72029 to 72035 selected, each with A pressed" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-copy.png" alt="Frames 72029 to 72035 selected, each with A pressed" width="626" height="620"></noscript><figcaption>Frames 72029 to 72035 selected for Copy. The status bar then says Clipboard 7 frames.</figcaption></figure>
+<h3 id="menu-paste">Paste</h3>
+<p>Writes the copied frames over the frames from the first selected one.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-paste.png" alt="The seven copied frames written over 72036 to 72042, and L now starts at 72043" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-paste.png" alt="The seven copied frames written over 72036 to 72042, and L now starts at 72043" width="626" height="620"></noscript><figcaption>Paste with 72036 selected. A is pressed on 72036 to 72042, and the L presses that were on 72041 and 72042 are gone.</figcaption></figure>
+<h3 id="menu-paste-insert">Paste Insert</h3>
+<p>Puts the copied frames in before the first selected frame and moves the frames there later.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-paste-insert.png" alt="The seven copied frames put in at 72036, and the empty frames and L presses moved 7 frames later" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-paste-insert.png" alt="The seven copied frames put in at 72036, and the empty frames and L presses moved 7 frames later" width="626" height="620"></noscript><figcaption>Paste Insert with 72036 selected. Nothing is lost, and L now starts at 72048 instead of 72041.</figcaption></figure>
+<h3 id="menu-cut">Cut</h3>
+<p>Copies the selected frames, then takes them out of the movie.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-cut.png" alt="Frames 72029 to 72035 gone and the frames after them moved up" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-cut.png" alt="Frames 72029 to 72035 gone and the frames after them moved up" width="626" height="620"></noscript><figcaption>Cut on 72029 to 72035. The frames after them move up, so L now starts at 72034.</figcaption></figure>
+<h3 id="menu-clear">Clear</h3>
+<p>Releases every button on the selected frames. The frames stay where they are.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-clear.png" alt="Frames 72029 to 72035 still there but with nothing pressed" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-clear.png" alt="Frames 72029 to 72035 still there but with nothing pressed" width="626" height="620"></noscript><figcaption>Clear on 72029 to 72035. The frames stay, with nothing pressed.</figcaption></figure>
+<h3 id="menu-delete">Delete</h3>
+<p>Takes the selected frames out of the movie without copying them.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-delete.png" alt="Frames 72029 to 72035 gone and the frames after them moved up" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-delete.png" alt="Frames 72029 to 72035 gone and the frames after them moved up" width="626" height="620"></noscript><figcaption>Delete on 72029 to 72035. The frames after them move up.</figcaption></figure>
+<h3 id="menu-insert">Insert</h3>
+<p>Puts one empty frame in before the first selected frame.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-insert.png" alt="One empty frame put in at 72029, with the A presses moved one frame later" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-insert.png" alt="One empty frame put in at 72029, with the A presses moved one frame later" width="626" height="620"></noscript><figcaption>Insert with 72029 to 72035 selected. One empty frame goes in at 72029.</figcaption></figure>
+<h3 id="menu-insert-of-frames">Insert # of Frames</h3>
+<p>Asks how many empty frames to put in before the first selected frame.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-insert-n.png" alt="A dialog titled Insert frames with a How many box" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-insert-n.png" alt="A dialog titled Insert frames with a How many box" width="626" height="620"></noscript><figcaption>Insert # of Frames asks how many.</figcaption></figure>
+<h3 id="menu-clone">Clone</h3>
+<p>Puts a copy of the selected frames right after them.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-clone.png" alt="The seven A frames repeated right after themselves, so A is pressed on 72029 to 72042" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-clone.png" alt="The seven A frames repeated right after themselves, so A is pressed on 72029 to 72042" width="626" height="620"></noscript><figcaption>Clone on 72029 to 72035. A is now pressed on 72029 to 72042.</figcaption></figure>
+<h3 id="menu-clone-times">Clone # Times</h3>
+<p>Asks how many copies of the selected frames to put after them.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-clone-n.png" alt="A dialog asking how many times to clone the frames picked" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-clone-n.png" alt="A dialog asking how many times to clone the frames picked" width="626" height="620"></noscript><figcaption>Clone # Times asks how many copies.</figcaption></figure>
+<h3 id="menu-truncate-movie">Truncate Movie</h3>
+<p>Takes away every frame from the first selected frame to the end of the movie.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-truncate.png" alt="The movie ending at frame 72029 with no rows after it" width="626" height="620"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-truncate.png" alt="The movie ending at frame 72029 with no rows after it" width="626" height="620"></noscript><figcaption>Truncate Movie with 72029 selected. The movie now ends there.</figcaption></figure>
+<h3 id="menu-branch">Branch</h3>
+<p>Makes a branch at the frame the game is on. It is in the menu only when you right-click that frame. See <a href="branches.html">Branches</a>.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/tastudio-mi-branch.png" alt="The right-click menu on frame 72016, the frame the game is on, with Branch as its last item" width="626" height="760"><noscript><img src="../assets/chimera-screenshots/tastudio-mi-branch.png" alt="The right-click menu on frame 72016, the frame the game is on, with Branch as its last item" width="626" height="760"></noscript><figcaption>Right-clicked on 72016, the frame the game is on, the menu ends with Branch.</figcaption></figure>
 <h2 id="info">What It Shows</h2>
 <div class="tablewrap"><table><thead><tr><th>Part</th><th>What it shows</th></tr></thead><tbody>
 <tr><td class="nm"><strong>Cursor column</strong></td><td class="desc">The first, narrow column. A blue arrow marks the frame the game is on. A number marks a branch's frame, the number of the branch.</td></tr>
