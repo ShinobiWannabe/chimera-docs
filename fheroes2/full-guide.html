@@ -69,13 +69,15 @@
 </ol>
 <h2 id="custom-maps">Custom Maps</h2>
 <p>fheroes2 plays the maps you add to the Maps group on Page 2. They are listed when you choose a scenario in the game, under New Game → Standard Game. A map can come from the game&#39;s MAPS folder or be a custom map, one made by a player. The file type tells which game a map is for. Maps for the original game end in .mp2, maps for the expansion The Price of Loyalty end in .mx2, and maps made with fheroes2 end in .fh2m. An .mx2 map also needs HEROES2X.AGG in the Expansion data group.</p>
-<p>The pictures at the end of this guide use BELTWAY.MP2, a map from the MAPS folder of the original game.</p>
+<p>The pictures in this guide use BELTWAY.MP2, a map from the MAPS folder of the original game.</p>
 
 <h2 id="open">Open the New Chimera Project Wizard</h2>
 <p>To run a game in Chimera you first make a project. A project holds the core, your game files and your settings, and it is where you make a movie (the list of inputs pressed on each frame). The New Chimera Project wizard makes the project. A wizard is a window that asks its questions one page at a time, and the sections below go through its pages in order.</p>
 <p>Open the File menu and choose New Chimera Project. The wizard opens on Page 1.</p>
 <h2 id="page-1">Page 1 - Choose the Core</h2>
 <p>Page 1 asks you to pick a core, either an emulator or a game. Everything on the later pages depends on this choice.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-page1-core-list.png" alt="The Core list of game cores with the mouse on fheroes2" width="620" height="510"><noscript><img src="../assets/chimera-screenshots/fheroes2-page1-core-list.png" alt="The Core list of game cores with the mouse on fheroes2" width="620" height="510"></noscript><figcaption>Set Kind to Games, then pick fheroes2 in the Core list.</figcaption></figure>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-page1.png" alt="Page 1 with fheroes2 chosen, System showing Heroes of Might and Magic II, greyed out" width="620" height="510"><noscript><img src="../assets/chimera-screenshots/fheroes2-page1.png" alt="Page 1 with fheroes2 chosen, System showing Heroes of Might and Magic II, greyed out" width="620" height="510"></noscript><figcaption>Page 1 with fheroes2 chosen. System and Renderer are greyed out.</figcaption></figure>
 <div class="tablewrap"><table><thead><tr><th>Option</th><th>What it does</th></tr></thead><tbody>
 <tr><td class="nm"><strong>Kind</strong></td><td class="desc">Emulators or Games. It decides which cores the Core list shows. fheroes2 is a game core, which runs one game. The wizard opens on the Kind, emulator or game, of the last core you used, if a core of that Kind is still installed.</td></tr>
 <tr><td class="nm"><strong>Core</strong></td><td class="desc">Lists the installed cores of that kind. Each line shows the core name, its version date and the systems it runs. Choose the fheroes2 line. If you have two builds of one core installed, the line also shows the first eight characters of the package's fingerprint in square brackets.</td></tr>
@@ -85,6 +87,7 @@
 <p>A link at the bottom takes you to the Chimera issue page, for reporting problems and asking for features. If no core is installed, Next shows a message that tells you to install one.</p>
 
 <h2 id="page-2">Page 2 - Add Your Files</h2>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-page2.png" alt="Page 2 with BELTWAY.MP2 under Maps and empty Expansion data and Saved games groups" width="620" height="510"><noscript><img src="../assets/chimera-screenshots/fheroes2-page2.png" alt="Page 2 with BELTWAY.MP2 under Maps and empty Expansion data and Saved games groups" width="620" height="510"></noscript><figcaption>Page 2 with BELTWAY.MP2 in the Maps group. See <a href="#custom-maps">Custom Maps</a>.</figcaption></figure>
 <p>This page asks for the game files and other data. The core decides what appears here. fheroes2 shows 3 groups of files. Hover over a group to see the core's own help text.</p>
 <div class="tablewrap"><table><thead><tr><th>Group</th><th>How many</th><th>File types</th><th>What it is for</th></tr></thead><tbody>
 <tr><td class="nm"><strong>Expansion data</strong></td><td>At most one</td><td class="mono">.agg</td><td class="desc">HEROES2X.AGG, the data file of the expansion The Price of Loyalty.</td></tr>
@@ -108,6 +111,7 @@
 <h2 id="page-3">Page 3 - Set Up the Game</h2>
 <p>This page asks for the emulation settings. Every setting here is part of the emulated game unless its description says otherwise. The project records each one at the value you leave it on, and a movie made with a project only plays back correctly with the same settings.</p>
 <h3 id="page-3-settings">Settings</h3>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-page3.png" alt="Page 3 with Starting Clock, Random seed, Game resolution, Hero speed, Computer player speed, Battle speed and The machine&#39;s clock starts at" width="620" height="510"><noscript><img src="../assets/chimera-screenshots/fheroes2-page3.png" alt="Page 3 with Starting Clock, Random seed, Game resolution, Hero speed, Computer player speed, Battle speed and The machine&#39;s clock starts at" width="620" height="510"></noscript><figcaption>Page 3 with the defaults. Starting Clock is selected, and its description is in the pane below.</figcaption></figure>
 <p>The grid lists the settings alphabetically. Click a row to read its description in the pane under the grid. A value that differs from the default is shown in bold. Right-click a row and choose Reset to put the default back. True or False settings and settings with a fixed set of choices are picked from a list. Number and text settings are typed in. The System and Renderer are not in the grid because Page 1 already asked for them. fheroes2 has 6 settings in the grid. All of them are always shown.</p>
 <div class="tablewrap"><table><thead><tr><th>Setting</th><th>Values</th><th>Default</th><th>What it does</th></tr></thead><tbody>
 <tr><td class="nm"><strong>Battle speed</strong></td><td class="mono">1 to 10</td><td class="mono">4</td><td class="desc">How fast the animations of a battle play, from 1 (slowest) to 10.</td></tr>
@@ -121,6 +125,7 @@
 <h2 id="page-4">Page 4 - Provide Firmware</h2>
 <p>This page asks where to find the firmware and game data files the core needs. fheroes2 always asks for at least one, so this page always appears. The list changes when you go back and change a setting.</p>
 <h3 id="page-4-list">The List</h3>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-page4.png" alt="Page 4 with the HEROES2.AGG row green, (your own dump), found" width="620" height="510"><noscript><img src="../assets/chimera-screenshots/fheroes2-page4.png" alt="Page 4 with the HEROES2.AGG row green, (your own dump), found" width="620" height="510"></noscript><figcaption>Page 4. HEROES2.AGG has no fixed SHA1, so the row shows (your own dump). Chimera found it on its own. If the row is red, press Scan Folder and pick the folder you extracted the game to.</figcaption></figure>
 <p>Each row shows the firmware name, the file name the core expects, its SHA1 and its status. The status reads "found" followed by a file name, "your own" followed by a file name, "not found", or "optional - core default used". A green row has a file and a red row does not. Hover over a row to read what the file is for.</p>
 <p>Chimera looks in the Firmware folder first. That folder is set under Config → Paths and is called Firmware beside Chimera by default. It also looks at files you chose for this core before. A file it finds is matched by its SHA1, so its name does not matter.</p>
 <h3 id="page-4-buttons">Buttons</h3>
@@ -139,14 +144,14 @@
 <h2 id="create">Create the Project</h2>
 <p>On the last page the Next button reads Create. Chimera then reads every file you added, which can take a while for large files, and checks them against the core's rules. If a file is refused, the wizard goes back to Page 2 and says why. If all is well, the wizard closes and the project opens in TAStudio at the first frame, which is the first picture the game draws.</p>
 <p>Some cores add a page that compiles the game's code before the project is made. fheroes2 does not, so you will not see it.</p>
-<p>To change a project's settings later, choose Project Settings in the File menu. A changed setting is a different machine, so the game starts again at frame 0 with your inputs kept. New Chimera Project also opens filled in with your last answers.</p>
-<p>The pictures below show the game running in Chimera.</p>
+<figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-tastudio.png" alt="TAStudio for the new BELTWAY project, empty and on frame 0, with mouse columns" width="600" height="623"><noscript><img src="../assets/chimera-screenshots/fheroes2-tastudio.png" alt="TAStudio for the new BELTWAY project, empty and on frame 0, with mouse columns" width="600" height="623"></noscript><figcaption>TAStudio right after Create. The columns are the mouse buttons, the wheel and the mouse position. The movie is empty.</figcaption></figure>
 <figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-game-title.png" alt="The Heroes of Might and Magic II title screen, a town street with signs for New Game, Load Game, High Scores, Credits and Quit" width="640" height="480"><noscript><img src="../assets/chimera-screenshots/fheroes2-game-title.png" alt="The Heroes of Might and Magic II title screen, a town street with signs for New Game, Load Game, High Scores, Credits and Quit" width="640" height="480"></noscript><figcaption>The title screen.</figcaption></figure>
 <figure class="shot"><img data-src="../assets/chimera-screenshots/fheroes2-game.png" alt="The Beltway map on Month 1, Week 1, Day 1, with a hero on horseback near a castle and treasure chests" width="640" height="480"><noscript><img src="../assets/chimera-screenshots/fheroes2-game.png" alt="The Beltway map on Month 1, Week 1, Day 1, with a hero on horseback near a castle and treasure chests" width="640" height="480"></noscript><figcaption>The Beltway map on its first day.</figcaption></figure>
+<p>To change a project's settings later, choose Project Settings in the File menu. A changed setting is a different machine, so the game starts again at frame 0 with your inputs kept. New Chimera Project also opens filled in with your last answers.</p>
   </main>
   <aside class="toc" id="toc" aria-label="Table of contents" hidden><div class="sidelabel">Table of contents</div><ul></ul></aside>
 </div>
-<footer class="foot">Chimera-docs · <a href="https://github.com/ToolAssisted-run/chimera-core-fheroes2">chimera-core-fheroes2</a> @ <code>0645d32</code></footer>
+<footer class="foot">Chimera-docs · <a href="https://github.com/ToolAssisted-run/chimera-core-fheroes2">chimera-core-fheroes2</a> @ <code>3afa19f</code></footer>
 <script src="../assets/search-index.js"></script>
 <script src="../assets/app.js"></script>
 <script id="lazypic-js">(function(){var q=[].slice.call(document.querySelectorAll('img[data-src]'));function go(i){if(i.dataset.src){i.src=i.dataset.src;i.removeAttribute('data-src')}}if(!('IntersectionObserver' in window)){q.forEach(go);return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){go(e.target);io.unobserve(e.target)}})},{rootMargin:'300px'});q.forEach(function(i){io.observe(i)})})();</script>
